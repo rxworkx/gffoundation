@@ -1,0 +1,350 @@
+
+html {
+height: 100%;
+}
+*{
+	margin:0;
+	padding:0;
+	
+}
+.con{
+	padding:2em;
+}
+.col-bottom-space .col-md-6{
+	margin-bottom:2em;
+}
+
+.height-80vh{height:80vh;}.height-65vh{height:65vh;}.height-60vh{height:60vh;}.height-50vh{height:50vh;}.height-45vh{height:45vh;}.height-30vh{height:30vh;}.height-25vh{	height:25vh;}.height-35vh{	height:35vh;}
+.height-100{height:100%;}.height-80{height:80%;}.height-60{height:60%;}.height-40{height:40%;}.height-20{height:20%;}.height-30{height:30%;}
+.width-85{width:85%;}.width-50{width:50%;}.width-100{width:100%;}
+.height-2em{height:2em}.height-4em{height:4em}.height-6em{height:6em}.height-8em{height:8em}.height-10em{height:10em}.height-12em{height:12em}.height-14em{height:14em}.height-16em{height:16em}.height-18em{height:18em}.height-20em{height:20em}
+.height-22em{height:24em}.height-26em{height:26em}.height-28em{height:28em}.height-30em{height:30em}.height-32em{height:32em}.height-34em{height:34em}.height-36em{height:36em}.height-38em{height:38em}.height-40em{height:40em}
+.nomp{margin:0;padding:0;}.no-margin{margin:0;}.no-padding{padding:0;}
+.pad1rem{padding:1rem;}.pad0-5rem{padding:0.5rem;}.pad2rem{padding:2rem;}
+.padding-1em{padding:1em;}.padding-0-5em{padding:0.5em;}.padding-2em{padding:2em;}.padding-3-5em{padding:3.5em;}
+.padding-bottom-3em{padding-bottom:3em;}.padding-bottom-2em{padding-bottom:2em;}
+ .margin1x{ margin-bottom:1rem; padding:2rem; }
+ .padr1{padding-right:1em;}
+ .bradius0-5rem{border-radius:0.5rem;}
+.relative{position:relative;}.absolute{position:absolute;}
+.btn-1{	background:linear-gradient(to top right,white, #000033, white);font-style:italic;font-weight:bold;}
+.btnx9{border:0.5px solid black;}.btnx9:hover{background:#000033;color:white;}
+.text-red, .tred{color:red;}.text-black{color:black;}.fbtext{color:#000033;}
+.bg-hex-f2f2f2, .f2bkg,.bgcolor-1{background:#f2f2f2;	color:black;}.fbbkg, .bgcolor-2{	background:#000033;	color:white;}
+.font-weight-600{font-weight:600;}.font-weight-700{	font-weight:700;}
+.overflow-hidden{overflow:hidden}
+.font-0em{font-size:0rem;}.font-0-7em{font-size:0.7em;}.font-0-8em{font-size:0.8em;}.font-0-9em{font-size:0.9em;}   .font-1-5em{font-size:1.5em;}.font.1-1em{font-size:1.1em;}.font-1-2em{font-size:1.2em;}.font-1-3em{font-size:1.3em;}.font-2em{font-size:2em;}
+ }
+ .bottom-100{bottom:100%}
+
+body{
+	font-size:1em;
+	margin:0;
+	padding:0;
+}
+
+header{
+	background:#f2f2f2;
+	margin:0;
+	display:none;
+}
+header a:hover {
+	text-decoration:none;
+	color:#000033;
+}
+header::after{
+	content:"";
+	display:table;
+	clear:both;
+}
+header .container{
+	margin-bottom:-1rem;
+	padding:0;
+	
+}
+.logo{
+font-size:1.5rem;
+color:#000033;
+font-weight:600;
+float:left;
+padding:1rem;
+padding-top:0.47rem;
+padding-bottom:1.5rem;
+
+}
+.logodown{
+	font-size:0.8rem;
+	margin-top:-0.5rem;
+}
+.logodown:hover{
+	color:#000033;
+}
+#mainnav{
+	padding:0 0.5rem 0.5rem 0.5rem;
+	float:right;
+	position:relative;
+	
+	
+}
+
+
+#mainnav ul{
+	margin:0;
+	padding:0;
+	list-style:none;
+}
+#mainnav li{
+	display:inline-block;
+
+	position:relative;
+	padding:1.4rem 1.5rem 1.5rem 0.5rem;
+
+}
+#mainnav a{
+	text-decoration:none;
+	text-transform:uppercase;
+	color:#000033;
+}
+
+#mainnav a:hover{
+	color:black;
+}
+#mainnav a::before{
+	content:"";
+	display:block;
+	height:5px;
+	width:0;
+	background-color:#000033;
+	position:absolute;
+	bottom:0.4rem;
+	transition:all ease-in-out 250ms;
+	
+}
+#mainnav a:hover::before{
+	width:85%;
+}
+
+#dropdownmenu1 a:hover::before{
+	width:0;
+	color:red;
+}
+
+#donate{
+	background:darkblue;
+	display:none;
+	
+}
+#donate:hover{
+	background:lightblue;
+}
+
+
+
+.showtext-home{
+	font-size:1.9em;
+	position:absolute;
+	top:8rem;
+	left:2;
+	right:2;
+	font-weight:600;
+}
+.hangbox{
+	z-index:1;
+position:relative;
+	bottom: 7rem;
+	left:0;
+	right:0;
+	background:white;
+	padding:2rem;
+	border-radius:0.2rem;
+	border:0.2rem solid #f2f2f2;
+	width:100%;
+	margin-bottom:1em;
+	
+}
+.topface{
+	z-index:1;
+	position:relative;
+
+	transition:opacity .3s ease-in;
+	transition-delay:.2s;
+	
+}
+.topface:hover{
+	opacity:0;
+}
+#wherewework-home .topface:hover{
+	opacity:0;
+}
+
+.underface{
+	z-index:0;
+	position:relative;
+}
+#wherewework-home .underface{
+	width:100%;	
+
+	bottom:30vh;	
+}
+
+#wherewework-home .border{
+	font-size:1.1rem;
+	color:black;
+	background:#f2f2f2;
+	
+
+}
+
+
+
+.border-bottom-gold{
+
+	border:0.4em solid gold;
+	border-top:0;
+	border-left:0;
+	border-right:0;
+
+}
+
+.showx{
+	position:relative;
+	overflow:hidden;
+	font-size:0.9rem;
+	
+}
+
+
+.showx-a{
+	background:#000033;
+	padding:0.8rem;
+	color:white;
+	position:absolute;
+	bottom:4rem;
+	display:inline-block;
+	text-transform:capitalize;
+	font-weight:600;
+}
+
+
+#about .showx-a{
+	background:none;
+	font-size:1.5em;
+	position:absolute;
+	top:25%;
+	bottom:15%;
+	left:2vh;
+	right:2vh;
+	font-weight:600;
+}
+#defininghumanity .showx-a{
+	background:none;
+	font-size:1.5em;
+	position:absolute;
+	top:25%;
+	bottom:15%;
+	left:2vh;
+	right:2vh;
+	font-weight:600;
+}
+ #sectors-2 .icon{
+	width:2em;
+	height:2em
+}
+#sectors-1 .icon, footer .icon{
+	width:1.5em;
+	height:1.5em
+}
+.card-header{font-weight:600;}
+#spin{
+	color:red;
+}
+#spin:before {
+	content:'';
+	animation:spin infinite 8s;
+}
+@keyframes spin {
+	0% {content:'COLLEAGUES';}
+	20% {content:'SPECIAL DAY';}
+	40% {content:"BIRTHDAY";}
+	60% {content:"GRADUATION";}
+	80% {content:"WEDDING";}
+	100% {content:"CLASS";}
+}
+footer{
+	
+	font-size:0.95em;
+	padding:1em 1em 1em 1em;
+	
+}
+
+footer a{
+	color:darkblue;
+}
+footer li{
+	list-style:none;
+}
+.bottombutton{
+	position:absolute;
+	bottom:1em;
+}
+
+
+@media only screen and (max-width: 360px){
+.showsect1 container{
+	word-wrap:break-word;
+}
+	.showsect1 h5{font-size:0.8rem;}
+}
+@media only screen and (min-width: 576px){
+	
+}
+@media only screen and (max-width: 576px){
+	
+}
+@media only screen and (max-width: 700px){
+	.logo{
+		font-size:1.1rem;
+	}
+	footer ul{
+		font-size:85%;
+	}
+
+}
+@media only screen and (min-width: 768px){
+	.bottombutton{position:absolute;bottom:2em;}
+}
+#definingkhumanity img:nth-child(1){
+	height:50em;
+}
+@media only screen and (max-width: 768px){
+	html{
+		font-size:90%;
+	}
+}
+@media only screen and (min-width: 992px){
+	
+}
+@media only screen and (max-width: 992px){
+	.logo{
+		font-size:1.2rem;
+	}	
+}
+@media only screen and (min-width: 1200px){
+	#navbutton,#mnav{
+		display:none;
+	}
+}
+@media only screen and (max-width: 1200px){
+	html{
+		font-size:95%;
+	}
+.con1{
+	min-height: 53vh;
+}
+#mainnav{
+	display:none;
+}
+
+}
+
+

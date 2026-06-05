@@ -1,0 +1,159 @@
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content='width=device-width,initial-scale=1.0'>
+
+<link rel="stylesheet" href="css/bootstrap.min.css"/>
+<link rel="stylesheet" type="text/css" href="css/style.css"/>
+<link rel="stylesheet" type="text/css" href="js/eclipseslider/eclipse.css"/>
+<link rel="stylesheet"type="text/css" href="css/all.css"/>
+<script src="js/angular.min.js"></script>
+<script src="js/jquery.min.js"></script>
+<script src="js/eclipseslider/eclipse.js"></script>
+<script src="js/bootstrap.min.js"></script>
+
+</head>
+<?php if (isset($_POST['join'])){
+$address=$_POST['joinaddress'];
+$subject = '<b>Grace James Foundation';
+$message = '<b>GRACE JAMES FOUNDATION</b>';
+$message .= 'Thank you for joining Grace James Foundation, you would be receiving our updates from time to time';
+ $headers = "From: support@gracejamesfoundation.org\nMIME-Version: 1.0\nContent-Type: text/html; charset=utf-8\n";
+'Reply-To: support@gracejamesfoundation'."\r\n" .
+'X-Mailer: PHP/' . phpversion();
+mail($address,$subject,$message,$headers);
+header('location:signup-donate.php');
+}?>
+<header class="row"style="">
+<div class="container">
+<a href="index.php"class="logo">G<t class="text-warning">R</t><t class="text-success">A</t><t class="text-primary">C</t><t class="text-danger">E</t> J<t class="text-warning">A</t><t class="text-success">M</t><t class="text-primary">E</t><t class="text-danger">S</t> 
+<br><div class="logodown">FOUNDATION</div></a>
+
+
+<nav id="mainnav">
+<ul>
+<li><a href="index.php"class="">Home</a></li>
+<li class="navbar">
+<div class="dropdown">
+	<a class="btn# dropdown-toggle" type="button" data-toggle="dropdown" >
+	About
+	</a>
+	<div class="dropdown-menu"id="dropdownmenu1">
+		<a class="dropdown-item"href="about.php">About Us</a>
+		<a class="dropdown-item"href="join.php">Get Involved</a>
+		<a class="dropdown-item"href="team.php">Team</a>
+		<a class="dropdown-item"href="leadershipcouncil.php">Leadership Council</a>
+		<a class="dropdown-item"href="contact.php">Contact Us</a>
+		
+	</div>
+	</div>
+	</li>
+<li><a href="ourwork.php"class="">Our Work</a></li>
+<li><a href="defininghumanity.php"class="">Humanity</a></li>
+<li><a href="sectors.php"class="">Sectors</a></li>
+<li><a href="team.php"class="">Teams</a></li>
+<li id="donate"style="padding-bottom:1rem;border-radius:0.3rem;"><a href="donate.php"class="text-white">Donate</a></li>
+</ul>
+</nav>
+<nav class="text-dark font-weight-600"id="mnav"style="z-index:1;font-size:90;">
+	
+	<ul id="nav2"class="w3-container">
+	<br>
+	<li><a href="index.php">Home</li></a>
+	<li><a href="about.php">About</li></a>
+	<tx style="font-size:85%">
+	<a class="dropdown-item"href="join.php">Get Involved</a>
+		<a class="dropdown-item"href="team.php">Team</a>
+		<a class="dropdown-item d-none"href="leadershipcouncil.php">Leadership Council</a>
+		<a class="dropdown-item"href="contact.php">Contact Us</a>
+	</tx>
+	<li><a href="ourwork.php"class="">Our Work</a></li>
+	<li><a href="defininghumanity.php"class="">Defining Humanity</a></li>
+	<li><a href="sectors.php"class="">Sectors</a></li>
+	<li><a href="team.php"class="">Teams</a></li>
+	</ul>
+
+</nav>
+<nav id="navbutton">
+<ul>
+<li><a href="donate.php"><button class="btn fbbkg "style="z-index:3;position:relative;">DONATE</button></a></li>
+<li id="3linebtn"><a onclick="hburg()"class=""><img style="cursor:pointer"src="images/hburg.png"></img></a></li>
+
+</ul>
+</nav>
+
+</div>
+</header>
+
+<script type="text/javascript">
+function hburg(){
+	var x = document.getElementById("mnav");
+	var y = document.getElementById("3linebtn");
+	var z = document.getElementById("xbtn");
+	if(x.style.opacity <= "0"){
+		x.style.opacity = "1";
+		x.style.transform = "4px 0px";
+		x.style.transition = "transform 0.5s cubic-bezier(0.77,0.2,0.05,1.0), opacity 0.55s ease"
+	}else{
+		x.style.opacity = "0";	
+	}
+}
+</script>
+<style>
+#navbutton{
+	margin-top:2.7%;
+	float:right;
+	position:relative;
+	
+}
+#navbutton .btn{
+	font-size:0.9rem;
+}
+
+#navbutton li{
+	display:inline-block;
+	position:relative;
+	padding:0 0.4rem 0 1rem;
+}
+#navbutton img{
+
+padding-right:0.5rem;
+position:relative;
+width:2.2em;
+height:2em;
+z-index:3;
+}
+#navbutton i:hover{
+	cursor:pointer;
+}
+
+
+
+#mnav{
+	padding:3em 3em 1.5em 3em;
+	opacity:0;
+	min-height:15vh;
+	background: #f2f2f2;
+	position:absolute;
+right:0%;
+	overflow:hidden;
+	z-index:1;
+
+}
+
+#mnav li{
+	list-style-type:none;
+	padding:0.3rem;
+}
+#mnav li:hover{
+	background:grey;
+	color:white;
+}
+#mnav a{
+	color:#000033;
+	text-decoration:none;
+	text-transform:uppercase;
+	transition:0.3s;
+}
+
+</style>
